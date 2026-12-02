@@ -21,7 +21,8 @@
 <style>
 html,body{margin:0;background:#161616}
 #palco{width:1200px;transform-origin:0 0}
-#palco>div{contain:paint}
+#palco>div{contain:paint;content-visibility:auto}
+.fita,.gira,.flutua,.tb-giro{will-change:transform}
 #moldura{margin:0 auto;overflow:hidden}
 
 body{margin:0}
@@ -81,7 +82,7 @@ body{margin:0}
 <div style="position: absolute; left: 64px; top: 650px; width: 360px; height: 470px">
 <div style="position: absolute; left: 0; top: 0; width: 360px; height: 470px; border: 1.5px solid #E5242B; box-sizing: border-box"></div>
 <div class="h" style="left: -5px; top: -5px"></div><div class="h" style="left: -5px; top: 230px"></div><div class="h" style="left: -5px; top: 465px"></div><div class="h" style="left: 175px; top: -5px"></div><div class="h" style="left: 175px; top: 465px"></div><div class="h" style="left: 355px; top: -5px"></div><div class="h" style="left: 355px; top: 230px"></div><div class="h" style="left: 355px; top: 465px"></div>
-<div class="flutua" role="img" aria-label="Julius" style="position: absolute; left: 0; top: 0; width: 360px; height: 470px; transform-origin: 50% 100%; filter: drop-shadow(0 0 2px rgba(255,255,255,0.95)) drop-shadow(5px 0 0 #E5242B) drop-shadow(-5px 0 0 #E5242B) drop-shadow(0 5px 0 #E5242B) drop-shadow(0 -5px 0 #E5242B)"><div class="pose"></div></div>
+<div class="flutua" role="img" aria-label="Julius" style="position: absolute; left: 0; top: 0; width: 360px; height: 470px; transform-origin: 50% 100%"><div class="pose" style="filter: drop-shadow(0 0 2px rgba(255,255,255,0.95)) drop-shadow(5px 0 0 #E5242B) drop-shadow(-5px 0 0 #E5242B) drop-shadow(0 5px 0 #E5242B) drop-shadow(0 -5px 0 #E5242B)"></div></div>
 </div>
 <div class="lg" style="position: absolute; left: 472px; top: 650px; font-size: 92px; line-height: 0.9">HELLO</div>
 <div style="position: absolute; left: 476px; top: 750px; width: 372px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5; color: #111111">
